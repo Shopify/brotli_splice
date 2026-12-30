@@ -6,7 +6,7 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    brotli (0.8.0)
+    brotli (0.9.1)
     minitest (5.27.0)
     rake (13.3.0)
 
